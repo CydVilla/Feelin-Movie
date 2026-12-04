@@ -65,12 +65,12 @@ const useStyles = makeStyles((theme) => ({
   },
 }));
 
-const Form = ({ onReviewCreated, handleCloseMovieModal = () => {} }) => {
+const Form = ({ onReviewCreated, handleCloseMovieModal = () => {}, initialValues = {} }) => {
   const classes = useStyles();
-  const [title, setTitle] = useState("");
-  const [year, setYear] = useState("");
+  const [title, setTitle] = useState(initialValues.title || "");
+  const [year, setYear] = useState(initialValues.year || "");
   const [review, setReview] = useState("");
-  const [imageURL, setImageURL] = useState("");
+  const [imageURL, setImageURL] = useState(initialValues.imageURL || "");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleSubmit = async (e) => {

@@ -5,6 +5,10 @@
 
 Feelin-Movie is an Airtable and React project in which visitors are able to submit reviews along with their favorite movie(s) of choice. Starting at the homepage, the user will be greeted by the existing movies reviews and be provided a form to submit their review as well as be able to upload a movie image for their respective movie. Ultimately, once populated with movie reviews, anyone visiting the site will haev no shortage of quality movies to see!
 
+## What's new
+
+The home page now shows movies **currently in theaters** with reviews from around the web, powered by the free [TMDB API](https://www.themoviedb.org/settings/api). Set `REACT_APP_TMDB_KEY` in a `.env` file. From any film you can **"Log this film to my journal"**, which opens the original Airtable-backed form prefilled. Your saved reviews live at `/journal` (Airtable env vars unchanged: `REACT_APP_AIRTABLE_BASE`, `REACT_APP_AIRTABLE_KEY`).
+
 ## Wireframes
 
 The wireframes included below includes the layout of the site, the placement of the form that will be utilized to allow upload if images/reviews and designs for various screensizes on mobile platforms. 
