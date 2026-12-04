@@ -153,11 +153,11 @@ const FullCard = ({ setToggle }) => {
       <div className={classes.container}>
         <Button
           component={Link}
-          to="/"
+          to="/journal"
           startIcon={<ArrowBackRoundedIcon />}
           className={classes.backLink}
         >
-          Back to reviews
+          Back to journal
         </Button>
 
         {isLoading ? (
@@ -214,7 +214,7 @@ const FullCard = ({ setToggle }) => {
               It may have been removed or never existed. Head back home to browse the
               latest reviews.
             </Typography>
-            <Button component={Link} to="/" variant="contained" color="primary">
+            <Button component={Link} to="/journal" variant="contained" color="primary">
               Back home
             </Button>
           </Paper>

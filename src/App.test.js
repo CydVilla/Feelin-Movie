@@ -18,7 +18,7 @@ test("renders the app shell", () => {
 
   expect(screen.getByText(/feelin' movie/i)).toBeInTheDocument();
   expect(
-    screen.getByRole("heading", { name: /track films you.ve watched/i })
+    screen.getByRole("heading", { name: /what.s in theaters/i })
   ).toBeInTheDocument();
-  expect(screen.getByText(/loading your cinematic picks/i)).toBeInTheDocument();
+  expect(screen.getByRole("link", { name: /my journal/i })).toBeInTheDocument();
 });

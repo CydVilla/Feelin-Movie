@@ -28,7 +28,7 @@ const DeleteButton = ({ id, setToggle, page }) => {
       setIsDeleting(true);
       await axios.delete(movieURL, config);
       if (page === "FullCard") {
-        history.push("/");
+        history.push("/journal");
       }
       setToggle((curr) => !curr);
     } catch (err) {

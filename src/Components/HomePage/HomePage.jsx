@@ -42,7 +42,7 @@ const HomePage = ({ toggle }) => {
           The social film journal
         </span>
         <Typography variant="h3" component="h1" className="HomePage__hero-title">
-          Track films you’ve watched.<br />Save those you want to see.
+          Your film journal.<br />Every take, in one place.
         </Typography>
         <Typography variant="body1" className="HomePage__hero-subtitle">
           Tell your friends what’s good. Keep every sharp take, favourite scene, and
