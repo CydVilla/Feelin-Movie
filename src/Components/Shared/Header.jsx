@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { makeStyles } from "@material-ui/core/styles";
 import AppBar from "@material-ui/core/AppBar";
 import Toolbar from "@material-ui/core/Toolbar";
@@ -63,6 +63,20 @@ const useStyles = makeStyles((theme) => ({
     letterSpacing: "0.14em",
     textTransform: "uppercase",
   },
+  nav: {
+    display: "flex",
+    gap: theme.spacing(2.5),
+    marginLeft: "auto",
+    "& a": {
+      color: theme.palette.text.secondary,
+      textDecoration: "none",
+      fontWeight: 700,
+      fontSize: "0.8rem",
+      letterSpacing: "0.1em",
+      textTransform: "uppercase",
+    },
+    "& a.active": { color: "#fff" },
+  },
   ctaButton: {
     borderRadius: 6,
     paddingInline: theme.spacing(2.25),
@@ -94,10 +108,14 @@ const Header = ({ setToggle }) => {
                 feelin' movie
               </Typography>
               <Typography variant="body2" className={classes.subtitle}>
-                Your film journal
+                Movies & your journal
               </Typography>
             </span>
           </Link>
+          <nav className={classes.nav}>
+            <NavLink exact to="/">In theaters</NavLink>
+            <NavLink to="/journal">My journal</NavLink>
+          </nav>
           <Button
             onClick={handleOpenMovieModal}
             color="primary"

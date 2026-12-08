@@ -6,7 +6,7 @@ import Form from "./Form";
 // pass in created deconstructed props from return
 // add <Form> to toggle Form on browser on the header 
 
-const ModalForm = ({ isMovieModalOpen, handleCloseMovieModal, onReviewCreated }) => {
+const ModalForm = ({ isMovieModalOpen, handleCloseMovieModal, onReviewCreated, initialValues }) => {
   return (
     <Modal
       open={isMovieModalOpen}
@@ -20,6 +20,7 @@ const ModalForm = ({ isMovieModalOpen, handleCloseMovieModal, onReviewCreated })
       <Fade in={isMovieModalOpen}>
         <div>
           <Form
+            initialValues={initialValues}
             onReviewCreated={onReviewCreated}
             handleCloseMovieModal={handleCloseMovieModal}
           />
